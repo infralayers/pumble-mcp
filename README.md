@@ -1,6 +1,7 @@
 # @infralayers/pumble-mcp
 
 [![npm version](https://img.shields.io/npm/v/@infralayers/pumble-mcp.svg?style=flat-square&color=blue)](https://www.npmjs.com/package/@infralayers/pumble-mcp)
+[![Docs](https://img.shields.io/badge/Docs-infralayers.net-246cae?style=flat-square)](https://infralayers.net/products/pumble-mcp/docs/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Node: >=18](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg?style=flat-square)](https://nodejs.org/)
 [![MCP Standard](https://img.shields.io/badge/MCP-1.0.0-purple.svg?style=flat-square)](https://modelcontextprotocol.io/)
@@ -9,6 +10,8 @@
 Universal, production-ready **Model Context Protocol (MCP)** server for **Pumble**. It connects autonomous AI agents and LLMs to your Pumble workspace with **100% official REST API coverage (26 tools)**, sub-millisecond in-memory entity resolution, affirmative execution receipts, and built-in anti-loop security guardrails.
 
 Works seamlessly across **Cursor**, **Cline / Roo Code**, **Windsurf**, **Claude Desktop**, **Claude Code CLI**, **Google Antigravity**, **Zed**, and any custom agent framework.
+
+- **Full Developer Documentation & 26-Tool Reference:** [infralayers.net/products/pumble-mcp/docs](https://infralayers.net/products/pumble-mcp/docs/)
 
 > **Security note:** the Pumble API key you configure grants broad,
 > workspace-wide access. Read the [Security / Permissions](#security--permissions)
